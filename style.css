@@ -1,0 +1,124 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #163c5c, #06101e 70%);
+    color: #e8faff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+#game {
+    width: 100%;
+    max-width: 1000px;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 58px;
+    letter-spacing: 12px;
+    color: #75eaff;
+    text-shadow: 0 0 20px #00c8ff;
+}
+
+header p {
+    letter-spacing: 7px;
+    color: #8baec5;
+    font-size: 13px;
+}
+
+.panel {
+    background: rgba(10, 32, 52, 0.9);
+    border: 1px solid #3d9bbd;
+    border-radius: 16px;
+    padding: 45px 25px;
+    box-shadow: 0 0 35px rgba(0, 195, 255, 0.15);
+}
+
+.panel h2 {
+    color: #80eaff;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.panel p {
+    color: #b5d0df;
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+button {
+    margin-top: 25px;
+    padding: 14px 35px;
+    background: linear-gradient(135deg, #00bde9, #1764b0);
+    color: white;
+    border: 1px solid #8cecff;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00c8ff;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.hud {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+    color: #8deaff;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#gameCanvas {
+    width: 100%;
+    background: #081a2a;
+    border: 2px solid #4bc9ee;
+    border-radius: 10px;
+    box-shadow: 0 0 25px rgba(0, 195, 255, 0.2);
+    cursor: crosshair;
+    touch-action: none;
+}
+
+.instructions {
+    margin-top: 12px;
+    color: #a8c9db;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 42px;
+    }
+
+    .panel {
+        padding: 30px 15px;
+    }
+
+    .hud {
+        font-size: 10px;
+    }
+}

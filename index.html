@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GO870 - Cryo Pantograph</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main id="game">
+        <header>
+            <h1>GO870</h1>
+            <p>CRYO PANTOGRAPH</p>
+        </header>
+
+        <section id="menu" class="panel">
+            <h2>FROST RHYTHM PROTOCOL</h2>
+            <p>Trace the miniature blueprint across the giant frost wall.</p>
+            <p>Avoid brittle frost fractures. Follow the scale rhythm.</p>
+            <button id="startBtn">START LEVEL 1</button>
+        </section>
+
+        <section id="gameArea" class="hidden">
+            <div class="hud">
+                <span id="levelLabel">LEVEL 1</span>
+                <span id="status">ALIGN THE PANTOGRAPH</span>
+                <span id="progress">0%</span>
+            </div>
+
+            <canvas id="gameCanvas" width="900" height="520"></canvas>
+
+            <p class="instructions" id="instructions">
+                Follow the blueprint using your mouse or arrow keys.
+            </p>
+
+            <button id="restartBtn">RESTART</button>
+        </section>
+
+        <section id="result" class="panel hidden">
+            <h2 id="resultTitle"></h2>
+            <p id="resultMessage"></p>
+            <button id="nextBtn">NEXT LEVEL</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
